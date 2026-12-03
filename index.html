@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>과학기술정보통신부 주요업무 안내 포털</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">본문 바로가기</a>
+
+  <!-- Top Utility Bar -->
+  <div class="gov-bar">
+    <div class="container gov-bar-inner">
+      <span class="gov-badge">
+        <svg class="gov-emblem" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+          <circle cx="12" cy="12" r="10" fill="#ffffff" />
+          <path d="M12 2a10 10 0 0 1 0 20 5 5 0 0 1 0-10 5 5 0 0 0 0-10z" fill="#e11d48" />
+          <path d="M12 22a10 10 0 0 1 0-20 5 5 0 0 1 0 10 5 5 0 0 0 0 10z" fill="#2563eb" />
+        </svg>
+        대한민국 정부 공식 안내
+      </span>
+      <span class="gov-desc">이 누리집은 과학기술정보통신부의 주요 업무와 정책을 국민께 알기 쉽게 소개하는 정보전달 포털입니다.</span>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand" aria-label="과학기술정보통신부 홈">
+        <div class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" width="36" height="36" fill="none">
+            <circle cx="18" cy="18" r="16" stroke="currentColor" stroke-width="2.2" />
+            <path d="M18 6C24.6 6 30 11.4 30 18C30 24.6 24.6 30 18 30" stroke="#0D9488" stroke-width="2.5" stroke-linecap="round" />
+            <circle cx="18" cy="18" r="5" fill="currentColor" />
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-sub">Ministry of Science and ICT</span>
+          <strong class="brand-title">과학기술정보통신부</strong>
+        </div>
+      </a>
+
+      <nav class="main-nav" aria-label="주요 메뉴">
+        <a href="#mandates">주요업무</a>
+        <a href="#policies">정책·사업</a>
+        <a href="#indicators">주요지표</a>
+        <a href="#news">알림·소식</a>
+        <a href="#participation">국민참여</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn-icon" id="search-toggle" aria-label="검색 열기">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </button>
+        <button type="button" class="btn-menu" id="mobile-menu-toggle" aria-label="메뉴 열기" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Search Drawer -->
+    <div class="search-drawer" id="search-drawer" hidden>
+      <div class="container search-drawer-inner">
+        <label for="portal-search" class="sr-only">정책 또는 업무 검색</label>
+        <input type="search" id="portal-search" placeholder="궁금한 정책, 사업명, 키워드를 입력하세요 (예: AI, R&D, 통신비, 우주)" />
+        <button type="button" class="btn btn-primary" id="search-submit">검색</button>
+        <button type="button" class="btn btn-ghost" id="search-close">닫기</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="hero-eyebrow">국민과 함께 여는 과학기술·디지털 미래</span>
+          <h1>과학기술과 디지털 혁신으로<br />국민의 삶을 더 풍요롭게</h1>
+          <p class="hero-lead">
+            과학기술정보통신부는 국가 연구개발(R&amp;D) 혁신, 인공지능(AI)·디지털 전환,
+            안전한 정보통신 네트워크 구축을 통해 대한민국의 미래 성장동력을 만들고 있습니다.
+          </p>
+          <div class="hero-actions">
+            <a href="#mandates" class="btn btn-primary">4대 핵심 업무 보기</a>
+            <a href="#policies" class="btn btn-outline">국민 체감 정책 찾기</a>
+          </div>
+        </div>
+
+        <div class="hero-cards" aria-label="빠른 안내">
+          <a href="#mandates" class="quick-card">
+            <span class="quick-tag">R&amp;D 혁신</span>
+            <strong>국가전략기술 육성</strong>
+            <p>반도체·이차전지·바이오 등 초격차 기술 확보</p>
+          </a>
+          <a href="#policies" class="quick-card">
+            <span class="quick-tag">AI·디지털</span>
+            <strong>전 국민 AI 일상화</strong>
+            <p>의료·복지·교육 등 생활 속 AI 서비스 확산</p>
+          </a>
+          <a href="#policies" class="quick-card">
+            <span class="quick-tag">통신·보안</span>
+            <strong>통신비 부담 완화</strong>
+            <p>알뜰폰 활성화 및 사이버 침해 예방 강화</p>
+          </a>
+          <a href="#participation" class="quick-card">
+            <span class="quick-tag">국민소통</span>
+            <strong>정책 제안·민원</strong>
+            <p>국민신문고 및 디지털 신문고 연결 안내</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 핵심 정책 스와이프 하이라이트 -->
+    <section class="section" aria-label="핵심 정책 하이라이트">
+      <div class="container">
+        <div class="section-header compact">
+          <span class="section-label">HIGHLIGHTS</span>
+          <h2>핵심 정책 스와이프 안내</h2>
+          <p>좌우로 스와이프하거나 화살표를 눌러 주요 정책을 빠르게 살펴보세요.</p>
+        </div>
+        <div class="swipe-wrapper">
+          <div class="swipe-viewport" id="swipe-viewport">
+            <div class="swipe-track" id="swipe-track">
+              <!-- Populated by app.js -->
+            </div>
+          </div>
+          <div class="swipe-controls">
+            <div class="swipe-dots" id="swipe-dots" role="tablist" aria-label="슬라이드 선택"></div>
+            <div class="swipe-arrows">
+              <button type="button" class="swipe-btn" id="swipe-prev" aria-label="이전 정책">&larr;</button>
+              <button type="button" class="swipe-btn" id="swipe-next" aria-label="다음 정책">&rarr;</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4대 핵심 업무 (Core Mandates) -->
+    <section id="mandates" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">CORE MANDATES</span>
+          <h2>과학기술정보통신부 4대 핵심 업무</h2>
+          <p>국민의 일상과 국가 경쟁력을 뒷받침하는 부처의 주요 역할을 분야별로 확인하세요.</p>
+        </div>
+
+        <div class="mandate-tabs" role="tablist" aria-label="핵심 업무 분야">
+          <button class="tab-btn active" role="tab" aria-selected="true" data-tab="rnd">1. 과학기술·R&amp;D</button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-tab="ai">2. 인공지능·디지털</button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-tab="ict">3. 통신·방송·보안</button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-tab="talent">4. 미래인재·우주</button>
+        </div>
+
+        <div class="mandate-panel" id="mandate-panel" role="tabpanel">
+          <!-- Populated by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 국민 체감 주요 정책·사업 -->
+    <section id="policies" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">CITIZEN POLICIES</span>
+          <h2>국민 체감 주요 정책·사업</h2>
+          <p>카테고리를 선택하거나 카드를 클릭해 세부 내용과 지원 대상을 확인하세요.</p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="정책 카테고리 필터">
+          <button class="filter-btn active" data-filter="all">전체</button>
+          <button class="filter-btn" data-filter="science">과학기술</button>
+          <button class="filter-btn" data-filter="digital">AI·디지털</button>
+          <button class="filter-btn" data-filter="telecom">통신·보안</button>
+          <button class="filter-btn" data-filter="talent">인재·우주</button>
+        </div>
+
+        <div class="policy-grid" id="policy-grid">
+          <!-- Populated by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 한눈에 보는 주요 지표 -->
+    <section id="indicators" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">KEY INDICATORS</span>
+          <h2>한눈에 보는 주요 추진 방향</h2>
+          <p>과학기술과 디지털 혁신이 만들어가는 대한민국의 변화 목표입니다.</p>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-card">
+            <span class="stat-label">국가전략기술</span>
+            <strong class="stat-value">12대 분야</strong>
+            <p class="stat-desc">반도체·디스플레이, 이차전지, 첨단바이오, 인공지능 등 집중 투자</p>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">디지털 포용</span>
+            <strong class="stat-value">전 국민</strong>
+            <p class="stat-desc">디지털 배움터 운영 및 취약계층 통신·정보접근성 지원 확대</p>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">사이버 안전</span>
+            <strong class="stat-value">24시간</strong>
+            <p class="stat-desc">보이스피싱·스미싱 차단 및 국가 사이버 위기 대응 체계 가동</p>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">미래 인재</span>
+            <strong class="stat-value">이공계 육성</strong>
+            <p class="stat-desc">연구생활장려금 지원 및 AI·SW 핵심 인재 양성 프로그램 추진</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 알림·소식 & 국민참여 -->
+    <section id="news" class="section section-alt">
+      <div class="container two-col-grid">
+        <div>
+          <div class="section-header compact">
+            <span class="section-label">NEWS &amp; NOTICE</span>
+            <h2>주요 알림·소식</h2>
+          </div>
+          <ul class="news-list" id="news-list">
+            <!-- Populated by app.js -->
+          </ul>
+        </div>
+
+        <div id="participation">
+          <div class="section-header compact">
+            <span class="section-label">PARTICIPATION</span>
+            <h2>국민참여 및 자주 묻는 질문</h2>
+          </div>
+          <div class="faq-list" id="faq-list">
+            <!-- Populated by app.js -->
+          </div>
+          <div class="cta-box">
+            <strong>더 자세한 민원·정책 제안이 필요하신가요?</strong>
+            <p>국민신문고 및 과학기술정보통신부 공식 누리집을 통해 의견을 남기실 수 있습니다.</p>
+            <div class="cta-links">
+              <a href="https://www.msit.go.kr" target="_blank" rel="noopener noreferrer" class="btn btn-primary">과기정통부 공식 누리집</a>
+              <a href="https://www.epeople.go.kr" target="_blank" rel="noopener noreferrer" class="btn btn-outline">국민신문고 바로가기</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong class="footer-brand">과학기술정보통신부</strong>
+        <p class="footer-addr">(30109) 세종특별자치시 갈매로 477 정부세종청사 4동 | 민원콜센터 1335 (무료)</p>
+        <p class="footer-copy">© Ministry of Science and ICT. 국민 정보전달 포털 안내용 페이지.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#mandates">주요업무</a>
+        <a href="#policies">정책·사업</a>
+        <a href="#news">알림·소식</a>
+        <a href="#participation">국민참여</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Policy Detail Modal -->
+  <div class="modal-backdrop" id="policy-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="modal-close" aria-label="창 닫기">&times;</button>
+      <span class="modal-badge" id="modal-badge"></span>
+      <h3 id="modal-title"></h3>
+      <p class="modal-summary" id="modal-summary"></p>
+      <div class="modal-details" id="modal-details"></div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-primary" id="modal-confirm">확인</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Action Button (FAB) -->
+  <div class="fab-container" aria-label="빠른 실행 메뉴">
+    <div class="fab-menu" id="fab-menu" hidden>
+      <button type="button" class="fab-item" id="fab-search">🔍 정책 검색</button>
+      <a href="#participation" class="fab-item" id="fab-faq">💬 민원·FAQ</a>
+      <button type="button" class="fab-item" id="fab-top">⬆️ 맨 위로</button>
+    </div>
+    <button type="button" class="fab-main" id="fab-toggle" aria-label="빠른 메뉴 열기" aria-expanded="false">+</button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
